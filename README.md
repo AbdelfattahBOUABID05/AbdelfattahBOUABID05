@@ -79,19 +79,46 @@ Hello! I'm **Abdelfattah Bouabid**, a Software Engineering student passionate ab
 
 ---
 
+
 ## 🚀 Featured Projects
 
-### 🔍 LogSOC – Intelligent Log Analysis & Monitoring
+<table>
+<tr>
+<td width="50%" valign="top">
 
-An intelligent platform designed for server log analysis, infrastructure monitoring and security anomaly detection.
+### 🔍 LogSOC
+**AI-Powered Log Analysis & Security Monitoring**
 
-**Technologies:** Python, Flask, Angular, Docker, Paramiko, Gemini AI, OpenAI.
+An intelligent platform for collecting, analyzing and monitoring Linux server logs, with automated anomaly detection and AI-assisted security insights.
 
-### ⚽ Tactix – Football Coaching & Tactical Board
+**Tech Stack:**
+- Python · Flask · SQLAlchemy
+- Angular · Tailwind CSS
+- Docker · Paramiko
+- Google Gemini · OpenAI
 
-A football coaching application for managing players, training sessions and tactical formations.
+<img src="https://img.shields.io/badge/Repository-Private-red?style=flat-square" alt="Private Repository"/>
 
-**Technologies:** Flutter, Laravel.
+</td>
+<td width="50%" valign="top">
+
+### ⚽ Tactix
+**Football Coaching & Tactical Board**
+
+A football coaching application designed to organize training sessions, manage players and create tactical formations through an interactive coaching board.
+
+**Tech Stack:**
+- Flutter · Dart
+- Laravel · PHP
+- REST API
+
+<a href="https://github.com/AbdelfattahBOUABID05/tactix_flutter.git">
+<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository"/>
+</a>
+
+</td>
+</tr>
+</table>
 
 ---
 
