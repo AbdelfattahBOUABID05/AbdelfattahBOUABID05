@@ -8,6 +8,23 @@
 
 </div>
 
+--
+<!-- PROFILE VISITORS -->
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=AbdelfattahBOUABID05&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
+
+</div>
+
+---
+
+<!-- DYNAMIC TYPING ANIMATION -->
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Master+GL-CC+%7C+Cloud+Computing;Software+Engineering+Enthusiast;DevOps+%26+CI%2FCD+Enthusiast;Full-Stack+Developer;Systems+%26+Cybersecurity" alt="Typing Animation"/>
+
+</div>
+
 ---
 
 ## 👨‍💻 About Me
