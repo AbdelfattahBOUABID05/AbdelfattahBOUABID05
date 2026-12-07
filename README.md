@@ -87,6 +87,14 @@ A football coaching application for managing players, training sessions and tact
 
 ---
 
+## 🐍 Contribution Activity
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/AbdelfattahBOUABID05/AbdelfattahBOUABID05/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake Animation"/>
+</div>
+
+---
+
 ## 📊 GitHub Analytics
 
 <div align="center">
